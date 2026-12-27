@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Политика конфиденциальности — Бухгалтерия · Карман</title>
+<style>
+body{margin:0;padding:24px;font:15px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1d2330;background:#f6f7f9}
+main{max-width:740px;margin:0 auto;background:#fff;border:1px solid #e3e6eb;border-radius:12px;padding:24px 28px}
+h1{font-size:22px;margin-top:0}h2{font-size:17px;margin-top:22px}
+code{background:#eef0f3;padding:1px 5px;border-radius:4px}
+a{color:#2f6fdf}
+</style>
+</head>
+<body>
+<main>
+<h1>Политика конфиденциальности — «Бухгалтерия · Карман»</h1>
+<p><strong>Дата обновления:</strong> 27.12.2026</p>
+
+<h2>1. Отсутствие центрального сервера</h2>
+<p>«Бухгалтерия · Карман» — бесплатное приложение с открытым исходным кодом (GPLv3), состоящее только из статических файлов. У приложения нет собственного сервера и базы данных. Автор приложения не собирает, не хранит и не получает доступа ни к каким данным пользователей.</p>
+
+<h2>2. Использование Google Drive API</h2>
+<p>Если пользователь добровольно подключает синхронизацию с Google Диском, приложение запрашивает минимальное разрешение <code>https://www.googleapis.com/auth/drive.appdata</code>:</p>
+<ul>
+  <li>Приложение получает доступ <strong>только</strong> к скрытой служебной папке самого приложения (<code>appDataFolder</code>) на личном Google Диске пользователя.</li>
+  <li>Приложение <strong>не имеет доступа</strong> к личным файлам, документам, фотографиям или папкам пользователя на Google Диске.</li>
+  <li>Через <code>appDataFolder</code> передаются исключительно файлы черновиков операций (<code>*.buh.json</code>) и файл настроек/сроков (<code>karman_config.json</code>) напрямую между телефоном пользователя и его настольной программой «Бухгалтерия».</li>
+</ul>
+
+<h2>3. Локальное хранение и удаление данных</h2>
+<p>До синхронизации записи хранятся локально в браузере телефона (IndexedDB). Пользователь может в любой момент удалить локальные данные в приложении или отозвать доступ приложения в настройках своего аккаунта Google — при отзыве папка <code>appDataFolder</code> удаляется автоматически.</p>
+
+<hr>
+<h1>Privacy Policy — Buhgalteria · Karman (English Summary)</h1>
+<p><strong>Last updated:</strong> 2026-12-27</p>
+<p>Buhgalteria · Karman is a free, open-source (GPLv3) static web application with no backend server. The developer does not collect, store, transmit, or share any user data.</p>
+<p>When a user optionally connects Google Drive sync, the app requests only the non-sensitive <code>https://www.googleapis.com/auth/drive.appdata</code> scope to read and write its own synchronization files (<code>*.buh.json</code> and <code>karman_config.json</code>) inside the user's hidden application data folder (<code>appDataFolder</code>). The app cannot view or access any other files on the user's Google Drive. Use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+<p><a href="./">← Вернуться в приложение</a></p>
+</main>
+</body>
+</html>
